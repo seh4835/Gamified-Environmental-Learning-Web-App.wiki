@@ -16,8 +16,9 @@ A gamified environmental learning platform designed to make sustainability engag
 ---
 
 ### Team
+- Seher Sanghani
 - Raghav Kaushik  
-- [Add your teammates here]
+- Sara Deshmukh
 
 ---
 
