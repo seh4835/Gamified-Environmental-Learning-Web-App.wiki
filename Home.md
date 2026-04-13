@@ -18,8 +18,15 @@ The platform rewards users with eco-points and badges while enabling teachers to
 
 ## 🔗 Navigation
 - [[Introduction]]
+- [[Literature-Survey]]
 - [[Objectives-and-Scope]]
+- [[Technology-Used]]
 - [[System-Architecture]]
+- [[Methodology]]
 - [[Implementation]]
 - [[Results]]
+- [[Challenges]]
+- [[Future-Scope]]
+- [[Conclusion]]
+- [[References]]
 - [[Demo]]
