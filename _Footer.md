@@ -24,7 +24,7 @@ A gamified environmental learning platform designed to make sustainability engag
 
 ### Links
 - [GitHub Repository](https://github.com/seh4835/Gamified-Environmental-Learning-Web-App)
-- Wiki Pages (this section)
+- [Wiki Pages (this section)](https://github.com/seh4835/Gamified-Environmental-Learning-Web-App.wiki.git)
 
 ---
 
